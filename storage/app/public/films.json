@@ -38,5 +38,53 @@
         "img_url": "https://pics.filmaffinity.com/As_bestas-275688233-large.jpg",
         "country": "España",
         "duration": 130
+    },
+    {
+        "name": "P",
+        "year": null,
+        "genre": null,
+        "country": "p",
+        "duration": "199",
+        "img_url": null
+    },
+    {
+        "name": "Pelicula",
+        "year": null,
+        "genre": "Accion",
+        "country": "España",
+        "duration": "120",
+        "img_url": null
+    },
+    {
+        "name": "Igual",
+        "year": "1200",
+        "genre": "accion",
+        "country": "venezuela",
+        "duration": "120",
+        "img_url": "https://www.cinesa.es/peliculas/"
+    },
+    {
+        "name": "Prueba",
+        "year": 1233,
+        "genre": "Terror",
+        "country": "España",
+        "duration": 123,
+        "img_url": "https://www.google.com/search?q=imagen+footer+web+ejemplo&sca_esv=832ad713a2c8197c&udm=2&biw=1280&bih=632&sxsrf=AKL5yDh5xi3mq9aTbew3NkYrydhjY8t-0A%3A1797435334701&ei=xq8ia4ywKtiL9u8PjJ7GwQU&ved=2ahUKEwiMq4a1oNiYAxXYhf0HHQyPMVgQ4dUDegQIBxAN&uact=5&oq=imagen+footer+web+ejemplo&gs_lp=Egtnd3Mtd2l6LWltZyIZaW1hZ2VuIGZvb3RlciB3ZWIgZWplbXBsb0joFFA-WK4QcAF4AJABAJgBVqAB3QSqAQE4uAEDyAEA-AEBmAIAoAIAmAMAiAYBkgcAoAdgsgcAuAcAwgcAyAcAgAgB&sclient=gws-wiz-img#sv=CAMSUxoyKhBlLVA5YUxpaEpIZ0JNbkNNMg5QOWFMaWhKSGdCTW5DTToOeFVCbHdoQkZQNjZPYU0gBCoXCgFzEhBlLVA5YUxpaEpIZ0JNbkNNGAEwAVACGAcg7v635g1KCBACGAEgAigB"
+    },
+    {
+        "name": "Diario de una pasion",
+        "year": 1233,
+        "genre": "Drama",
+        "country": "USA",
+        "duration": 120,
+        "img_url": "https://www.google.com/search?q=peliculas&oq=peliculas&gs_lcrp=EgZjaHJvbWUqBggAEEUYOzIGCAAQRRg7Mg0IARAAGIMBGLEDGIAEMg0IAhAAGIMBGLEDGIAEMg0IAxAAGIMBGLEDGIAEMg0IBBAAGIMBGLEDGIAEMg0IBRAAGIMBGLEDGIAEMgYIBhBFGDwyBggHEEUYPNIBCDE0MjZqMGo3qAIAsAIA&sourceid=chrome&source=chrome.ob&ie=UTF-8"
+    },
+    {
+        "name": "Cumbres Borrascosas",
+        "year": 1990,
+        "genre": "Romance",
+        "country": "USA",
+        "duration": 120,
+        "img_url": "https://www.google.com/search?q=peliculas&oq=peliculas&gs_lcrp=EgZjaHJvbWUqBggAEEUYOzIGCAAQRRg7Mg0IARAAGIMBGLEDGIAEMg0IAhAAGIMBGLEDGIAEMg0IAxAAGIMBGLEDGIAEMg0IBBAAGIMBGLEDGIAEMg0IBRAAGIMBGLEDGIAEMgYIBhBFGDwyBggHEEUYPNIBCDE0MjZqMGo3qAIAsAIA&sourceid=chrome&source=chrome.ob&ie=UTF-8"
     }
 ]
